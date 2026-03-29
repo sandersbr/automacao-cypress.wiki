@@ -1,6 +1,7 @@
 
  # Roteiro de estudos Cypress (do zero ao avançado)
 
+## Fundamentos (1–2 dias)
  
 ```
 
@@ -17,6 +18,141 @@
         • Como funciona o navegador
 
       Se já sabe isso, pode avançar.
+
+
+```
+
+Expandindo o centeúdo acima:
+
+
+```
+Vou te contextualizar de forma direta e prática 👇
+
+🧪 1. Teste manual vs automatizado
+👆 Teste manual
+
+É quando uma pessoa testa o sistema na mão, como um usuário faria.
+
+Exemplo:
+
+Você abre um site e:
+
+clica em botões
+preenche formulários
+verifica se algo quebrou
+
+👉 Tudo isso sem código.
+
+Quando usar:
+Explorar funcionalidades novas
+Testes rápidos
+UX (experiência do usuário)
+Limitações:
+Demorado
+Repetitivo
+Fácil de cometer erros humanos
+🤖 Teste automatizado
+
+Aqui você escreve código que testa o sistema automaticamente.
+
+Exemplo:
+
+Um script que:
+
+entra no site
+faz login
+verifica se aparece "Bem-vindo"
+
+Tudo sozinho.
+
+Vantagens:
+Rápido
+Repetível
+Confiável
+Ideal para rodar sempre (CI/CD)
+Desvantagens:
+Precisa de código
+Custo inicial maior
+🧠 Resumindo:
+Manual = humano testando
+Automatizado = código testando
+
+👉 O ideal no mundo real: usar os dois juntos
+
+🔍 2. Testes E2E vs Unitários
+
+Isso aqui é sobre o nível do teste.
+
+🧩 Teste unitário (Unit Test)
+
+Testa uma pequena parte do código isolada (uma função, por exemplo).
+
+Exemplo:
+
+Uma função:
+
+function soma(a, b) {
+  return a + b;
+}
+
+Teste:
+
+soma(2, 3) → deve retornar 5
+
+👉 Aqui você não testa interface, banco, nem API.
+
+Características:
+Rápido
+Simples
+Muito específico
+Fácil de manter
+🌐 Teste E2E (End-to-End)
+
+Testa o sistema inteiro como um usuário real.
+
+Exemplo:
+abrir site
+clicar em "login"
+digitar usuário e senha
+entrar no sistema
+ver dashboard
+
+👉 Isso é exatamente o que ferramentas como o Cypress fazem.
+
+Características:
+Mais lento
+Mais complexo
+Testa tudo integrado
+Pega erros reais de fluxo
+🧠 Comparação rápida
+Tipo	O que testa	Velocidade	Complexidade
+Unitário	Pequenas partes	⚡ Muito rápido	🟢 Baixa
+E2E	Sistema completo	🐢 Mais lento	🔴 Alta
+🎯 Como isso se conecta com Cypress?
+
+O Cypress é focado em:
+👉 Testes E2E (principalmente)
+👉 Simular o comportamento real do usuário
+
+Ou seja:
+
+clicar
+navegar
+validar interface
+🧠 Regra prática de mercado
+
+Um projeto saudável costuma ter:
+
+🧩 Muitos testes unitários
+🔗 Alguns testes de integração
+🌐 Poucos testes E2E (mas bem estratégicos)
+
+👉 Porque E2E é caro e lento, mas extremamente valioso.
+```
+
+## Preparar o ambiente (1 dia)
+
+```
 	  
 	  
 	  
